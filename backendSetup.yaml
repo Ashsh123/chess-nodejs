@@ -1,0 +1,25 @@
+# Server JS code
+
+- Import : express, http, socket.io, chess.js
+
+
+- Create Express App Instance
+- Initialise HTTP server with Express
+- Instantiate socket.io on HTTP server
+
+- Create Chess object instance (chess.js)
+
+
+- Initialize:
+  - Players object: track socket Ids, roles (White/black)
+  - CurrentPlayer: track current turn
+
+- Configure Express App:
+  - Use EJS templating engine
+  - Serve static files from 'public' directory
+
+- Define rote for root URL
+- Render EJS template 'index'
+- Title: "Custom Chess Game"
+
+- Socket
