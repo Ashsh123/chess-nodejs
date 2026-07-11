@@ -31,6 +31,12 @@ The project demonstrates real-time communication using WebSockets, server-side g
 
 ---
 
+## ♟️ Multiplayer Chess
+
+![Multiplayer Chess](assets/multiplayer.png)
+
+---
+
 ## 🎮 Gameplay
 
 ![Gameplay](assets/gameplay.png)
