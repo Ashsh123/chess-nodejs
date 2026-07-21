@@ -43,6 +43,22 @@ The project demonstrates real-time communication using WebSockets, server-side g
 
 ---
 
+## 🎮 Invalid Move
+
+![Gameplay](assets/invalidmove.png)
+
+---
+## 🎮 Winner Move
+
+![Gameplay](assets/winner.png)
+
+---
+## 🎮 Server logs, error and debugs
+
+![Gameplay](assets/serverlogs.png)
+
+---
+
 # 🚀 Features
 
 ## ♟️ Multiplayer Chess
